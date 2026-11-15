@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://tatmake.com.br/sitemap.xml
