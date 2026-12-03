@@ -106,9 +106,15 @@ dialog{border:0;padding:36px;background:var(--paper);color:var(--ink);width:min(
 
 .hero-purchase {
   align-self: center;
+  justify-self: center;
   display: grid;
   justify-items: center;
-  gap: 8px;
+  gap: 16px;
+  box-sizing: border-box;
+  width: min(100%, 420px);
+  padding: clamp(24px, 3.3vw, 42px) 20px;
+  border: 1px solid #a55e4880;
+  background: #a55e4809;
   text-align: center;
 }
 
@@ -120,7 +126,10 @@ dialog{border:0;padding:36px;background:var(--paper);color:var(--ink);width:min(
 }
 
 .hero-purchase .date-note {
+  width: min(100%, 140px);
   margin: 0;
+  padding-top: 14px;
+  border-top: 1px solid #a55e4866;
   color: #535f5a;
   font-size: 13px;
   line-height: 1.6;
@@ -169,11 +178,7 @@ dialog{border:0;padding:36px;background:var(--paper);color:var(--ink);width:min(
   .hero-offer { grid-template-columns: 1fr; }
   .hero .hero-offer-heading { font-size: 25px; }
 
-  .hero-purchase {
-    grid-row: 3;
-    padding-top: 24px;
-    border-top: 1px solid #a55e4840;
-  }
+  .hero-purchase { grid-row: 3; }
 }
 
 .hero-next {
