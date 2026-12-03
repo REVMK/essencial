@@ -88,9 +88,15 @@ dialog{border:0;padding:36px;background:var(--paper);color:var(--ink);width:min(
   grid-column: 1 / -1;
   margin: 0;
   padding: 18px 22px;
-  background: #e0e7dc;
-  color: #123e37;
-  font: 600 16px/1.6 var(--sans);
+  background: #f1e0d8;
+  color: #7e4535;
+  font: 600 18px/1.6 var(--sans);
+  text-align: center;
+}
+
+.hero-next span {
+  display: block;
+  text-wrap: balance;
 }
 
 .offer-exclusion {
